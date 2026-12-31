@@ -1,5 +1,4 @@
 docker run ^
 -p 8888:8888 ^
--v "notebooks":"/app/nb" ^
--w /app/nb ^
+-v "home":"/manim" ^
 manimcommunity/manim jupyter lab --ip=0.0.0.0
