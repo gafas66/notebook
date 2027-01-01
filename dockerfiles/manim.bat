@@ -1,5 +1,5 @@
 :: BUILD local latex version
-docker build -t manimtex dockerfiles
+docker build -t manimtex dockerfiles --target manimtex
 
 docker run ^
 -p 8888:8888 ^
